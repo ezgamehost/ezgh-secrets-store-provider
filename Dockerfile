@@ -1,6 +1,6 @@
 # Build context: the repository root. The secrets-store add-on's provider image: one static binary
 # on distroless, run as root (the driver's provider directory on the host is root's).
-FROM mirror.gcr.io/library/golang:1.27.1-alpine AS build
+FROM mirror.gcr.io/library/golang:1.27.5-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
